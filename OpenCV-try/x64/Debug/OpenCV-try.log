@@ -1,2 +1,3 @@
 ﻿  opencv_test.cpp
+D:\test\OpenCV-try\opencv_test.cpp(69,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
   OpenCV-try.vcxproj -> D:\test\OpenCV-try\x64\Debug\OpenCV-try.exe

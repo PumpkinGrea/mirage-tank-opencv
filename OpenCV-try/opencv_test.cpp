@@ -66,7 +66,7 @@ end2:
         {
             int x = grey_image1.at<uchar>(i, j);
             int y = grey_image2.at<uchar>(i, j);
-            int z = (y / 2) / ((y / 2 - x / 2 - 128) / 255 + 1);
+            int z = (y / 2) / ((y / 2 - x / 2 - 128) / 255.0 + 1);
             int a = y / 2 - x / 2 + 127;
             tank.at<cv::Vec4b>(i, j)[0] = z;
             tank.at<cv::Vec4b>(i, j)[1] = z;
